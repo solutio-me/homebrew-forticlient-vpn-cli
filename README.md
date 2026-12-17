@@ -1,9 +1,10 @@
-# homebrew-forticlient-vpn-cli
+# FortiClient CLI by Solutio — tap Homebrew
 
 Tap Homebrew para o [`forticlient-vpn-cli`](https://github.com/solutio-me/forticlient-vpn-cli) —
-o CLI `vpn` que liga, desliga e consulta uma VPN FortiClient no macOS por comando.
+o CLI `fctvpn` que liga, desliga e consulta uma VPN FortiClient no macOS por comando.
 
-> O pacote chama-se `forticlient-vpn-cli`; o comando instalado continua a ser `vpn`.
+> O pacote chama-se `forticlient-vpn-cli`; o comando instalado chama-se `fctvpn`
+> (a partir da 0.20.0 — antes era `vpn`).
 
 ## Instalação
 
@@ -15,8 +16,8 @@ brew install forticlient-vpn-cli
 
 (ou, num passo: `brew install solutio-me/forticlient-vpn-cli/forticlient-vpn-cli`)
 
-Depois: `vpn help`. O `vpn` compila um auxiliar Swift no primeiro uso, por isso
-precisa das Command Line Tools do Xcode (`xcode-select --install`).
+Depois: `fctvpn help`. O `fctvpn` compila um auxiliar Swift no primeiro uso, por
+isso precisa das Command Line Tools do Xcode (`xcode-select --install`).
 
 ## Cortar uma nova versão
 

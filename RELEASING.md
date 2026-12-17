@@ -1,17 +1,17 @@
 # Processo de release do `forticlient-vpn-cli`
 
 Dois repositórios:
-- [`solutio-me/forticlient-vpn-cli`](https://github.com/solutio-me/forticlient-vpn-cli) — o código do CLI (comando `vpn`).
+- [`solutio-me/forticlient-vpn-cli`](https://github.com/solutio-me/forticlient-vpn-cli) — o código do CLI (comando `fctvpn`).
 - `solutio-me/homebrew-forticlient-vpn-cli` (este) — o tap com a `Formula/forticlient-vpn-cli.rb`.
 
 ## Passos para cortar a versão `X.Y.Z`
 
 1. No repo `solutio-me/forticlient-vpn-cli`, com tudo commitado em `main` e a
-   suíte verde (`zsh tests/run.zsh`), confirma que `bin/vpn` reporta a versão certa:
+   suíte verde (`zsh tests/run.zsh`), confirma que `bin/fctvpn` reporta a versão certa:
    ```sh
-   ./bin/vpn --version        # deve dizer: vpn X.Y.Z
+   ./bin/fctvpn --version        # deve dizer: fctvpn X.Y.Z
    ```
-   (a versão está em `readonly VPN_CLI_VERSION="X.Y.Z"` no topo de `bin/vpn`.)
+   (a versão está em `readonly VPN_CLI_VERSION="X.Y.Z"` no topo de `bin/fctvpn`.)
 
 2. Cria a tag e a release no GitHub:
    ```sh
@@ -43,8 +43,9 @@ Dois repositórios:
 
 ## Notas
 
-- O nome do pacote/fórmula é `forticlient-vpn-cli`; o comando instalado continua
-  a chamar-se `vpn` (vem de `bin/vpn`).
+- O nome do pacote/fórmula é `forticlient-vpn-cli`; o comando instalado chama-se
+  `fctvpn` (vem de `bin/fctvpn`). Até à 0.19.0 o comando chamava-se `vpn` — renomear
+  o binário é mudança incompatível, por isso subiu a minor (0.20.0).
 - Dependência de runtime: `swiftc` (Command Line Tools do Xcode), usado para
   compilar `libexec/fct-msg.swift` no primeiro uso. Está em `caveats`, não em
   `depends_on` (é fornecido pelo macOS/Xcode, não pelo Homebrew).
