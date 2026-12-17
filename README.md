@@ -7,6 +7,7 @@ desliga e consulta uma VPN FortiClient no macOS por comando.
 
 ```sh
 brew tap solutio-me/vpn
+brew trust solutio-me/vpn   # Homebrew 7 pede confianca em taps de terceiros
 brew install vpn
 ```
 
