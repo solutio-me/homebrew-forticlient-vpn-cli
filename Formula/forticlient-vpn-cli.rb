@@ -1,8 +1,8 @@
-class Vpn < Formula
+class ForticlientVpnCli < Formula
   desc "CLI para macOS que liga, desliga e consulta uma VPN FortiClient por comando"
-  homepage "https://github.com/solutio-me/vpn"
-  url "https://github.com/solutio-me/vpn/archive/refs/tags/v0.19.0.tar.gz"
-  sha256 "473d0cda581e9b37563eb4bb30eafd434306a99d0ef292c9263e7329911549bc"
+  homepage "https://github.com/solutio-me/forticlient-vpn-cli"
+  url "https://github.com/solutio-me/forticlient-vpn-cli/archive/refs/tags/v0.19.0.tar.gz"
+  sha256 "a14378f4d4cf3e5f1146bd6007432c4a1c5272c47ae71baa273f3ef6b2efd465"
   license "MIT"
 
   def install
