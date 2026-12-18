@@ -1,20 +1,20 @@
 class ForticlientVpnCli < Formula
-  desc "CLI para macOS que liga, desliga e consulta uma VPN FortiClient por comando"
+  desc "macOS CLI that connects, disconnects and queries a FortiClient VPN by command"
   homepage "https://github.com/solutio-me/forticlient-vpn-cli"
-  url "https://github.com/solutio-me/forticlient-vpn-cli/archive/refs/tags/v0.20.0.tar.gz"
-  sha256 "dbc184821fa7c6c48a946b381e92af283e097c3a545c50b1a2e2f95d452e0699"
+  url "https://github.com/solutio-me/forticlient-vpn-cli/archive/refs/tags/v0.21.0.tar.gz"
+  sha256 "6ce9e5cd03199785179283b8c43bb9d4a862795a4ee9946645ae7bfc749b9dc5"
   license "MIT"
 
   def install
-    # O `fctvpn` localiza o auxiliar por ${0:A:h:h}/libexec; preservar bin/ + libexec/.
+    # `fctvpn` locates the helper via ${0:A:h:h}/libexec; preserve bin/ + libexec/.
     prefix.install "bin", "libexec"
     doc.install "README.md", "config.example"
   end
 
   def caveats
     <<~EOS
-      O `fctvpn` compila um auxiliar Swift (libexec/fct-msg.swift) no primeiro uso.
-      Precisa do `swiftc` das Command Line Tools do Xcode:
+      `fctvpn` compiles a Swift helper (libexec/fct-msg.swift) on first use.
+      It needs `swiftc` from the Xcode Command Line Tools:
         xcode-select --install
     EOS
   end
